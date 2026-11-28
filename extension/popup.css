@@ -1,0 +1,24 @@
+body {
+  width: 300px;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 13px;
+  padding: 12px 14px;
+  margin: 0;
+}
+h1 { font-size: 15px; margin: 0 0 6px; color: #c00; }
+.hint { color: #555; }
+label { display: block; font-weight: 600; margin: 10px 0 4px; }
+input { width: 100%; box-sizing: border-box; padding: 7px; border: 1px solid #ccc; border-radius: 6px; }
+button {
+  margin-top: 8px;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 16px;
+  background: #c00;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: #a00; }
+#saveStatus { margin-top: 6px; min-height: 16px; }
+hr { border: none; border-top: 1px solid #e5e5e5; margin: 12px 0 4px; }

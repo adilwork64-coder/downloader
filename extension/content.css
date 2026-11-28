@@ -1,0 +1,92 @@
+/* YouTube Downloader - injected button + in-page progress panel */
+#ytd-download-btn {
+  margin-left: 8px;
+  padding: 0 16px;
+  height: 36px;
+  border: none;
+  border-radius: 18px;
+  background: #c00;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#ytd-download-btn:hover { background: #a00; }
+
+#ytd-panel {
+  position: fixed;
+  top: 70px;
+  right: 16px;
+  width: 360px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: #fff;
+  color: #111;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  z-index: 99999;
+  font-family: Roboto, Arial, sans-serif;
+  font-size: 13px;
+  display: none;
+}
+#ytd-panel.ytd-open { display: block; }
+#ytd-panel .ytd-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #c00;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 12px 12px 0 0;
+}
+#ytd-panel .ytd-close {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+#ytd-panel .ytd-status { padding: 10px 14px 0; color: #444; }
+#ytd-panel .ytd-video { display: flex; gap: 10px; padding: 10px 14px 0; align-items: center; }
+#ytd-panel .ytd-thumb { width: 86px; border-radius: 8px; }
+#ytd-panel .ytd-thumb-sm { width: 56px; }
+#ytd-panel .ytd-title { font-weight: 600; }
+#ytd-panel .ytd-qualities { padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+#ytd-panel .ytd-quality {
+  border: 1px solid #ddd;
+  background: #f6f6f6;
+  border-radius: 18px;
+  padding: 7px 14px;
+  cursor: pointer;
+  font-size: 13px;
+}
+#ytd-panel .ytd-quality:hover { background: #ffe9e9; border-color: #c00; }
+#ytd-panel .ytd-downloads { padding: 0 14px 12px; }
+#ytd-panel .ytd-dl { border-top: 1px solid #eee; padding: 10px 0; }
+#ytd-panel .ytd-dl-top { display: flex; gap: 10px; align-items: center; }
+#ytd-panel .ytd-dl-title { font-weight: 600; max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+#ytd-panel .ytd-dl-sub { color: #666; }
+#ytd-panel .ytd-bar { height: 8px; background: #e5e5e5; border-radius: 4px; margin: 8px 0 6px; overflow: hidden; }
+#ytd-panel .ytd-bar-fill { height: 100%; width: 0%; background: #c00; transition: width 0.4s ease; }
+#ytd-panel .ytd-dl-stats { color: #333; }
+#ytd-panel .ytd-dl-actions { margin-top: 6px; display: flex; gap: 6px; }
+#ytd-panel .ytd-dl-actions button {
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 14px;
+  padding: 4px 12px;
+  cursor: pointer;
+  font-size: 12px;
+}
+#ytd-panel .ytd-dl-actions button:hover { background: #f0f0f0; }
+
+@media (prefers-color-scheme: dark) {
+  #ytd-panel { background: #212121; color: #eee; }
+  #ytd-panel .ytd-status, #ytd-panel .ytd-dl-stats { color: #ccc; }
+  #ytd-panel .ytd-quality { background: #333; border-color: #555; color: #eee; }
+  #ytd-panel .ytd-dl { border-top-color: #444; }
+  #ytd-panel .ytd-dl-actions button { background: #333; color: #eee; border-color: #555; }
+}

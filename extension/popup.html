@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>YouTube Downloader</h1>
+  <p class="hint">Backend sirf download link nikaalta hai. Asli download
+  tumhare apne internet se, YouTube page par lage Download button se hota hai.</p>
+
+  <label for="backendUrl">Backend URL</label>
+  <input id="backendUrl" type="text" placeholder="https://your-backend.onrender.com" spellcheck="false">
+  <button id="saveBtn">Save</button>
+  <div id="saveStatus" class="hint"></div>
+
+  <hr>
+  <button id="openYt">YouTube kholo</button>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

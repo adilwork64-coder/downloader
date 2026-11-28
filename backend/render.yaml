@@ -1,0 +1,14 @@
+# Render Blueprint - deploy this backend as a free web service.
+# If you deploy manually from the Render dashboard instead, use the
+# same build/start commands and set the service root to this folder.
+services:
+  - type: web
+    name: youtube-downloader-backend
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
